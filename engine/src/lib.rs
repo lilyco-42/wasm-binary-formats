@@ -69,7 +69,8 @@ pub extern "C" fn last_error(buf: *mut u8, cap: i32) -> i32 {
     LAST_ERROR.with(|slot| copy_str(&slot.borrow(), buf, cap))
 }
 
-#[no_mangle]
+// Keep the browser ABI without shadowing the host C runtime open symbol.
+#[cfg_attr(target_arch = "wasm32", no_mangle)]
 pub extern "C" fn open(ptr: *const u8, len: i32) -> i32 {
     if ptr.is_null() || len <= 0 {
         set_error("empty input");
