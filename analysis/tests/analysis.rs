@@ -137,12 +137,28 @@ fn a_distribution_binary_comes_through_the_same_abi() {
             cells[2]
         );
     }
-    // Stripped means `.symtab` is gone, not that nothing is named: the dynamic table still defines
-    // `_init`, `_fini`, `data_start` and the rest, each in a section, each therefore indexed.
-    assert!(
-        names_len() > 0,
-        "a distribution binary with {declared} dynamic symbols named none of them"
-    );
+    // A stripped distribution binary can have only undefined dynamic imports. Enumerate both
+    // complete ELF symbol tables independently of the capped report and require the index to
+    // contain exactly the distinct addresses that the file actually names.
+    use object::{Object, ObjectSymbol, SymbolKind};
+    let file = object::File::parse(bytes.as_slice()).expect("valid distribution ELF");
+    assert_eq!(file.format(), object::BinaryFormat::Elf);
+    assert_eq!(declared, file.dynamic_symbols().count());
+    let expected: std::collections::BTreeSet<u64> = file
+        .symbols()
+        .chain(file.dynamic_symbols())
+        .filter(|symbol| {
+            !symbol.is_undefined()
+                && symbol.section_index().is_some()
+                && !matches!(symbol.kind(), SymbolKind::Section | SymbolKind::File)
+                && symbol.name().is_ok_and(|name| !name.trim().is_empty())
+        })
+        .map(|symbol| symbol.address())
+        .collect();
+    assert_eq!(names_len(), expected.len(), "address index differs from ELF symbols");
+    for address in expected {
+        assert!(name_for(address).is_some(), "missing name at {address:#x}");
+    }
 }
 
 #[test]
