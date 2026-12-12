@@ -81,6 +81,10 @@ jobs:
             engine/target/wasm32-unknown-unknown/release/apk_lens.wasm
           node test/disasm.test.mjs apk-lens-disasm.wasm
 
+      - name: Parse the demo page
+        working-directory: .
+        run: node tools/check-demo.mjs
+
       # One artifact per module, and each with a single path: an upload that lists two files keeps
       # their directories, which is exactly what broke the site assembly the first time.
       - uses: actions/upload-artifact@v4
@@ -99,6 +103,8 @@ jobs:
           path: apk-lens-disasm.wasm
 
   pages:
+    # Production Pages is protected and permits deployment only from main.
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: engine
     runs-on: ubuntu-latest
     permissions:
@@ -122,8 +128,6 @@ jobs:
         with:
           name: apk-lens-disasm-wasm
           path: artifact-disasm
-      - name: Parse the demo page
-        run: node tools/check-demo.mjs
       - name: Assemble site
         run: |
           mkdir -p site
