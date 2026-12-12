@@ -256,22 +256,22 @@ mean it is ~5.2 MB raw, so the tiering decision matters more than the spec count
 ## Coverage against a cited definition of "common"
 
 "所有常见格式都能解析" needs someone else's enumeration, not ours. `tools/coverage.mjs` compares
-what this repo can do against **google/magika `content_types_kb.min.json`** (Apache-2.0, 353 labels:
-353 total, 219 binary, 134 text) and Kaitai's live spec tree, and writes
+what this repo can do against **google/magika `content_types_kb.min.json`** (Apache-2.0, 480 labels:
+480 total, 306 binary, 174 text) and Kaitai's live spec tree, and writes
 `catalog/coverage.json`. `.github/workflows/coverage.yml` rebuilds it on push and weekly, fails if
 the committed matrix disagrees with upstream, and asserts the buckets add up.
 
 | state | binary labels | share |
 |---|---|---|
-| own Rust reader, named header fields decoded | 57 | 26.0% |
-| own Rust reader, container framing only | 29 | 13.2% |
-| generated Kaitai reader, load-gated in CI | 41 | 18.7% |
+| own Rust reader, named header fields decoded | 54 | 17.6% |
+| own Rust reader, container framing only | 29 | 9.5% |
+| generated Kaitai reader, load-gated in CI | 43 | 14.1% |
 | an upstream spec exists but the pinned compiler lacks it | 0 | 0.0% |
-| **no parser at all - real gap** | **92** | 42.0% |
-| **covered, any level** | **127** | 58.0% |
+| **no parser at all - real gap** | **180** | 58.8% |
+| **covered, any level** | **126** | 41.2% |
 
-Top binary gap groups by count: unknown 48, archive 10, image 7, application 7, document 6,
-code 5, executable 4, inode 3, text 1, undefined 1.
+Top binary gap groups by count: application 80, image 29, archive 23, executable 20,
+unknown 14, document 8, inode 4, code 1, undefined 1.
 Named gaps that an end user would call common: `ppt` - the last compound-file Office type, and
 re-probed here rather than repeated: LibreOffice accepts `ppt:impress8_export` for a PNG (opened as a
 Draw document) and then refuses the store with `SfxBaseModel::impl_store ... 0x81a`, and nothing on
@@ -287,9 +287,9 @@ does exist upstream, and `sevenzip` because `py7zr` turned out to be installed a
 reader for it here - see below. `otf` is the same story a fourth time: the blocker on record was "no CFF
 charstring writer runs here", and the writer has been installed in this repo's own venv the whole time.
 
-So the honest answer to the objective is **no, not yet**: 127 of 219 binary labels have a parser
-that runs here (57 field-level and 29 container-level from our own Rust engine, 41 generated from
-Kaitai specs and load-gated in CI), 92 have none. The buckets are deliberately separate from "identified" - the Tika
+So the honest answer to the objective is **no, not yet**: 126 of 306 binary labels have a parser
+that runs here (54 field-level and 29 container-level from our own Rust engine, 43 generated from
+Kaitai specs and load-gated in CI), 180 have none. The upstream taxonomy expanded from 353 to 480 labels; this is not a like-for-like comparison with the older coverage percentage. The buckets are deliberately separate from "identified" - the Tika
 signature table covers 353 types for naming a file, which is not the same as parsing it.
 
 ## Analysis modules, fetched only when a visitor asks
@@ -1048,9 +1048,9 @@ builds the wasm target and runs both test layers on CI.
 
 ### Where the breadth work stands, and what is deliberately not attempted
 
-Coverage is scored against magika's 219 binary labels: **127 covered** (57 field-level and 29
-container-level from this repo's own readers, 41 generated and mostly load-gated), **92 with no
-parser**. Four things follow from measuring rather than assuming, and are recorded so the next pass
+Coverage is scored against magika's current 306 binary labels: **126 covered** (54 field-level and 29
+container-level from this repo's own readers, 43 generated and mostly load-gated), **180 with no
+parser**. Historical counts below use the earlier taxonomy. Four things follow from measuring rather than assuming, and are recorded so the next pass
 does not re-derive them:
 
 * Labels that share framing are where the cheap breadth is, and the count moves only when a fixture

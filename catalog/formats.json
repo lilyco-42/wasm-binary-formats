@@ -1,27 +1,27 @@
 {
   "summary": {
-    "total": 1826,
+    "total": 1955,
     "byTier": {
       "parse": 49,
-      "unpack": 87,
+      "unpack": 90,
       "execute": 2,
-      "identify": 1688
+      "identify": 1814
     },
-    "actionableWithoutSignatureTables": 138,
+    "actionableWithoutSignatureTables": 141,
     "implementedHere": 5,
     "byFamily": {
       "encryption": 5,
-      "document": 206,
+      "document": 207,
       "executable": 16,
       "android-package": 8,
-      "archive": 43,
-      "compression": 18,
-      "filesystem": 28,
+      "archive": 44,
+      "compression": 19,
+      "filesystem": 29,
       "partition": 7,
-      "other": 1160,
-      "font": 1,
-      "av": 223,
-      "image": 111
+      "other": 1270,
+      "font": 3,
+      "av": 229,
+      "image": 118
     }
   },
   "licenceNotes": [
@@ -465,6 +465,13 @@
       "status": "catalogued"
     },
     {
+      "module": "unpack:cpio_svr4_crc_swupdate",
+      "tier": "unpack",
+      "family": "archive",
+      "source": "libarchive archive.h ARCHIVE_FORMAT_* (BSD-2)",
+      "status": "catalogued"
+    },
+    {
       "module": "unpack:cpio_svr4_nocrc",
       "tier": "unpack",
       "family": "archive",
@@ -602,6 +609,13 @@
       "tier": "unpack",
       "family": "archive",
       "source": "libarchive archive.h ARCHIVE_FORMAT_* (BSD-2)",
+      "status": "catalogued"
+    },
+    {
+      "module": "decompress:b64",
+      "tier": "unpack",
+      "family": "compression",
+      "source": "libarchive archive.h ARCHIVE_FILTER_* (BSD-2)",
       "status": "catalogued"
     },
     {
@@ -809,6 +823,13 @@
     },
     {
       "module": "filesystem:hfs",
+      "tier": "unpack",
+      "family": "filesystem",
+      "source": "log2timeline/dfvfs dfvfs/vfs/*_file_system.py (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "filesystem:keramics",
       "tier": "unpack",
       "family": "filesystem",
       "source": "log2timeline/dfvfs dfvfs/vfs/*_file_system.py (Apache-2.0)",
@@ -2474,6 +2495,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/tzif",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/ulpfec",
       "tier": "identify",
       "family": "other",
@@ -2650,6 +2678,13 @@
     },
     {
       "module": "identify:application/vnd.amazon.ebook",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/vnd.amazon.mobi8-ebook",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -2874,6 +2909,20 @@
     },
     {
       "module": "identify:application/vnd.clonk.c4group",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/vnd.comicbook+zip",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/vnd.comicbook-rar",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -4700,13 +4749,6 @@
       "status": "catalogued"
     },
     {
-      "module": "identify:application/vnd.ms-package.3dmanufacturing-3dmodel+xml",
-      "tier": "identify",
-      "family": "other",
-      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
-      "status": "catalogued"
-    },
-    {
       "module": "identify:application/vnd.ms-pki.seccat",
       "tier": "identify",
       "family": "other",
@@ -6016,6 +6058,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/vnd.sketchup.skp",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/vnd.smaf",
       "tier": "identify",
       "family": "other",
@@ -6059,6 +6108,13 @@
     },
     {
       "module": "identify:application/vnd.spotfire.sfs",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/vnd.squashfs",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -6877,6 +6933,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-3ds-max",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-7z-compressed",
       "tier": "identify",
       "family": "other",
@@ -6919,6 +6982,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-adobe-swatch-exchange",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-amf",
       "tier": "identify",
       "family": "other",
@@ -6927,6 +6997,34 @@
     },
     {
       "module": "identify:application/x-amiga-disk-format",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-amiga-executable",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-anki-package",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-aportisdoc",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-appinventor-project",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -6996,7 +7094,28 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-autodesk-revit",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-axcrypt",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-bam",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-bam-index",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7122,7 +7241,28 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-bigbed",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-bigwig",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-bittorrent",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-blender",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7151,6 +7291,34 @@
     },
     {
       "module": "identify:application/x-bzip2",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-casio-fxi",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-casio-g1m",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-cb7",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-cbt",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7192,6 +7360,27 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-clamav-database",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-clamav-diff",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-commodore-tape",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-compress",
       "tier": "identify",
       "family": "archive",
@@ -7220,6 +7409,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-crossword",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-csh",
       "tier": "identify",
       "family": "other",
@@ -7241,6 +7437,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-device-tree-blob",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-dex",
       "tier": "identify",
       "family": "other",
@@ -7249,6 +7452,13 @@
     },
     {
       "module": "identify:application/x-director",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-dmp",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7311,6 +7521,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-elasto-mania-level",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-elc",
       "tier": "identify",
       "family": "other",
@@ -7367,7 +7584,35 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-extension-fcstd",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-fastcad",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-fat-diskimage",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-fbx",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-fec",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7381,7 +7626,21 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-fictionbook3",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-filemaker",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-finale",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7528,7 +7787,42 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-fritzing-bundle",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-futuresplash",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-garmin-gdb",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-gbx",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-gcov-data",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-gcov-notes",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7543,6 +7837,27 @@
     },
     {
       "module": "identify:application/x-geopackage; version=1.1Or1.0",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-gettext-translation",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-git-pack",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-glulx",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7584,6 +7899,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-haihaisoft-drm",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-hdf",
       "tier": "identify",
       "family": "other",
@@ -7619,6 +7941,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-ichitaro",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-idl-save-file",
       "tier": "identify",
       "family": "other",
@@ -7626,7 +7955,28 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-imagedisk",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-intel-aml",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-internet-archive",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-ipynb+json",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7724,6 +8074,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-jw-cad",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-kdelnk",
       "tier": "identify",
       "family": "other",
@@ -7738,7 +8095,21 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-krita",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-latex",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-lego-lxf",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7753,6 +8124,48 @@
     },
     {
       "module": "identify:application/x-lharc",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-libreoffice-pack",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-ligo-frame",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-lrzip",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-lua-bytecode",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-lucene-index",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-lvm2",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7774,6 +8187,13 @@
     },
     {
       "module": "identify:application/x-lzma",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-lzx",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7871,6 +8291,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-mame-chd",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-matlab-data",
       "tier": "identify",
       "family": "other",
@@ -7899,6 +8326,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-mikrotik-npk",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-mmm-digisonde",
       "tier": "identify",
       "family": "other",
@@ -7914,6 +8348,20 @@
     },
     {
       "module": "identify:application/x-monotone-source-repo",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-mozlz4",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-mpq",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -7941,6 +8389,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-ms-hlk-package",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-ms-installer",
       "tier": "identify",
       "family": "other",
@@ -7956,6 +8411,20 @@
     },
     {
       "module": "identify:application/x-ms-owner",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-ms-reader",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-ms-thumbs-db",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -8102,6 +8571,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-musescore",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-mysql-db",
       "tier": "identify",
       "family": "other",
@@ -8137,6 +8613,27 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-navi-animation",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-navitel-map",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-ndjson",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-nesrom",
       "tier": "identify",
       "family": "other",
@@ -8151,7 +8648,42 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-nexrad-level3",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-nufx",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-nupkg",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-nwc",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-object",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-openoffice-registry-cache",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -8165,7 +8697,28 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-osm-pbf",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-parquet",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-pcp-archive",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-pdfjs-bcmap",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -8207,6 +8760,20 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-powerbi",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-procreate",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-project",
       "tier": "identify",
       "family": "other",
@@ -8214,7 +8781,56 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-promethean-flipchart",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-prt",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-ps3-package",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-ps3-theme",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-python-bytecode",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-python-pickle",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-qemu-disk",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-qt-translation",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -8287,6 +8903,13 @@
       "module": "identify:application/x-rpm",
       "tier": "identify",
       "family": "archive",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-rpm-header",
+      "tier": "identify",
+      "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
       "status": "catalogued"
     },
@@ -8424,6 +9047,20 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-scratch-project",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-selinux-policy-package",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-sfdu",
       "tier": "identify",
       "family": "other",
@@ -8480,7 +9117,35 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-sketch",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-smarttech-notebook",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-snappy-framed",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-source-bsp",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-spectrum-rzx",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -8502,6 +9167,13 @@
     },
     {
       "module": "identify:application/x-sqlite3",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-sqlserver-compact",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -8753,6 +9425,27 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-trainz-cdp",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-ubi-image",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-uboot-image",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-uc2-compressed",
       "tier": "identify",
       "family": "other",
@@ -8760,7 +9453,28 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-ucsc-2bit",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-unreal-uz",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-ustar",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-vcdiff",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -8775,6 +9489,13 @@
     },
     {
       "module": "identify:application/x-vmdk",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-vnd.corel.draw.document+zip",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -8802,6 +9523,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-vst-preset",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-wacz",
       "tier": "identify",
       "family": "other",
@@ -8816,7 +9544,35 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-warcraft3-map",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-warcraft3-replay",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-webarchive",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-wfdb-annotation",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-windows-kernel-dump",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -8879,6 +9635,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:application/x-xdelta",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:application/x-xfig",
       "tier": "identify",
       "family": "other",
@@ -8929,6 +9692,13 @@
     },
     {
       "module": "identify:application/x-zoo",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:application/x-zsync",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -9992,6 +10762,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:audio/x-ape",
+      "tier": "identify",
+      "family": "av",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:audio/x-caf",
       "tier": "identify",
       "family": "av",
@@ -10021,6 +10798,13 @@
     },
     {
       "module": "identify:audio/x-matroska",
+      "tier": "identify",
+      "family": "av",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:audio/x-mfi",
       "tier": "identify",
       "family": "av",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -10090,7 +10874,35 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:audio/x-rex2",
+      "tier": "identify",
+      "family": "av",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:audio/x-s3m",
+      "tier": "identify",
+      "family": "av",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:audio/x-sap",
+      "tier": "identify",
+      "family": "av",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:audio/x-soundfont",
+      "tier": "identify",
+      "family": "av",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:audio/x-ym",
       "tier": "identify",
       "family": "av",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -10142,6 +10954,20 @@
       "module": "identify:chemical/x-xyz",
       "tier": "identify",
       "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:font/woff",
+      "tier": "identify",
+      "family": "font",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:font/woff2",
+      "tier": "identify",
+      "family": "font",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
       "status": "catalogued"
     },
@@ -10293,6 +11119,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:image/jxr",
+      "tier": "identify",
+      "family": "image",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:image/naplps",
       "tier": "identify",
       "family": "image",
@@ -10301,6 +11134,13 @@
     },
     {
       "module": "identify:image/nitf",
+      "tier": "identify",
+      "family": "image",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:image/openraster",
       "tier": "identify",
       "family": "image",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -10496,6 +11336,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:image/vnd.ms-dds",
+      "tier": "identify",
+      "family": "image",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:image/vnd.ms-modi",
       "tier": "identify",
       "family": "image",
@@ -10685,6 +11532,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:image/x-paintshoppro",
+      "tier": "identify",
+      "family": "image",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:image/x-pict",
       "tier": "identify",
       "family": "image",
@@ -10721,6 +11575,13 @@
     },
     {
       "module": "identify:image/x-portable-pixmap",
+      "tier": "identify",
+      "family": "image",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:image/x-quake-sprite",
       "tier": "identify",
       "family": "image",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -10888,7 +11749,21 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:image/x-svm",
+      "tier": "identify",
+      "family": "image",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:image/x-tga",
+      "tier": "identify",
+      "family": "image",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:image/x-win-bitmap",
       "tier": "identify",
       "family": "image",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -11063,6 +11938,13 @@
       "status": "catalogued"
     },
     {
+      "module": "identify:model/3mf",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
       "module": "identify:model/e57",
       "tier": "identify",
       "family": "other",
@@ -11071,6 +11953,13 @@
     },
     {
       "module": "identify:model/example",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:model/gltf-binary",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -11183,6 +12072,13 @@
     },
     {
       "module": "identify:model/vnd.parasolid.transmit.text",
+      "tier": "identify",
+      "family": "other",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:model/vnd.usdz+zip",
       "tier": "identify",
       "family": "other",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
@@ -12107,6 +13003,13 @@
     },
     {
       "module": "identify:text/x-ruby",
+      "tier": "identify",
+      "family": "document",
+      "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
+      "status": "catalogued"
+    },
+    {
+      "module": "identify:text/x-rust",
       "tier": "identify",
       "family": "document",
       "source": "Apache Tika tika-mimetypes.xml (Apache-2.0)",
