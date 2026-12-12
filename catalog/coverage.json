@@ -1,16 +1,16 @@
 {
   "summary": {
     "source": "google/magika content_types_kb.min.json (Apache-2.0)",
-    "labels": 353,
-    "binaryLabels": 219,
-    "textLabels": 134,
-    "specGenerated": 43,
+    "labels": 480,
+    "binaryLabels": 306,
+    "textLabels": 174,
+    "specGenerated": 45,
     "specAvailable": 0,
-    "binaryGenerated": 41,
-    "selfFields": 57,
+    "binaryGenerated": 43,
+    "selfFields": 54,
     "selfContainer": 29,
     "binarySpecAvailable": 0,
-    "gaps": 92,
+    "gaps": 180,
     "implementedHere": [
       "parse:pe-header",
       "parse:dex-header",
@@ -19,52 +19,25 @@
       "run:apk-web-assets"
     ],
     "gapByGroup": {
-      "unknown": 48,
-      "image": 7,
-      "archive": 10,
-      "code": 5,
-      "document": 6,
-      "executable": 4,
-      "text": 1,
-      "application": 7,
-      "inode": 3,
-      "undefined": 1
+      "executable": 20,
+      "image": 29,
+      "application": 80,
+      "archive": 23,
+      "document": 8,
+      "unknown": 14,
+      "inode": 4,
+      "undefined": 1,
+      "code": 1
     }
   },
   "rows": [
     {
-      "label": "3gp",
-      "group": "video",
-      "mime": "video/3gpp",
-      "isText": false,
-      "extensions": [
-        "3gp"
-      ],
-      "kaitaiSpecs": [],
-      "generatedHere": false,
-      "selfLevel": "fields",
-      "status": "self-fields"
-    },
-    {
       "label": "3ds",
-      "group": "unknown",
+      "group": "executable",
       "mime": "application/octet-stream",
       "isText": false,
       "extensions": [
         "3ds"
-      ],
-      "kaitaiSpecs": [],
-      "generatedHere": false,
-      "selfLevel": "",
-      "status": "gap"
-    },
-    {
-      "label": "3dsx",
-      "group": "unknown",
-      "mime": "application/octet-stream",
-      "isText": false,
-      "extensions": [
-        "3dsx"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -85,6 +58,32 @@
       "status": "gap"
     },
     {
+      "label": "3dsx",
+      "group": "executable",
+      "mime": "application/octet-stream",
+      "isText": false,
+      "extensions": [
+        "3dsx"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "3gp",
+      "group": "video",
+      "mime": "video/3gpp",
+      "isText": false,
+      "extensions": [
+        "3gp"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "fields",
+      "status": "self-fields"
+    },
+    {
       "label": "3mf",
       "group": "image",
       "mime": "application/vnd.ms-package.3dmanufacturing-3dmodel+xml",
@@ -99,11 +98,25 @@
     },
     {
       "label": "abnf",
-      "group": "unknown",
+      "group": "code",
       "mime": "text/plain",
-      "isText": false,
+      "isText": true,
       "extensions": [
         "abnf"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "access",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "accdb",
+        "mdb"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -127,16 +140,19 @@
       "label": "ada",
       "group": "code",
       "mime": "text/x-ada",
-      "isText": false,
-      "extensions": [],
+      "isText": true,
+      "extensions": [
+        "adb",
+        "ads"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
     },
     {
       "label": "aff",
-      "group": "unknown",
+      "group": "text",
       "mime": "text/plain",
       "isText": true,
       "extensions": [
@@ -162,7 +178,7 @@
     },
     {
       "label": "aidl",
-      "group": "unknown",
+      "group": "code",
       "mime": "text/plain",
       "isText": true,
       "extensions": [
@@ -172,6 +188,19 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "alembic",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "abc"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "algol68",
@@ -188,11 +217,24 @@
     },
     {
       "label": "ani",
-      "group": "unknown",
+      "group": "image",
       "mime": "application/x-navi-animation",
       "isText": false,
       "extensions": [
         "ani"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "aout",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "out"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -230,7 +272,7 @@
     },
     {
       "label": "appledouble",
-      "group": "unknown",
+      "group": "application",
       "mime": "multipart/appledouble",
       "isText": false,
       "extensions": [],
@@ -254,7 +296,7 @@
     },
     {
       "label": "applesingle",
-      "group": "unknown",
+      "group": "application",
       "mime": "application/applefile",
       "isText": false,
       "extensions": [],
@@ -268,7 +310,10 @@
       "group": "archive",
       "mime": "application/x-archive",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "a",
+        "ar"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "container",
@@ -288,11 +333,27 @@
       "status": "gap"
     },
     {
+      "label": "arcgrid",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "asc",
+        "grd"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
       "label": "arj",
       "group": "archive",
       "mime": "application/arj",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "arj"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -300,10 +361,13 @@
     },
     {
       "label": "arrow",
-      "group": "unknown",
-      "mime": "vnd.apache.arrow.file",
+      "group": "application",
+      "mime": "application/vnd.apache.arrow.file",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "arrow",
+        "feather"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "fields",
@@ -323,35 +387,37 @@
       "status": "text"
     },
     {
+      "label": "asciidoc",
+      "group": "document",
+      "mime": "text/asciidoc",
+      "isText": true,
+      "extensions": [
+        "adoc",
+        "asciidoc",
+        "asc"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
       "label": "asd",
-      "group": "unknown",
+      "group": "archive",
       "mime": "",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "asd"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
       "status": "gap"
     },
     {
-      "label": "au",
-      "group": "audio",
-      "mime": "audio/basic",
-      "isText": false,
-      "extensions": [
-        "au"
-      ],
-      "kaitaiSpecs": [
-        "au"
-      ],
-      "generatedHere": true,
-      "selfLevel": "",
-      "status": "spec-generated"
-    },
-    {
       "label": "asf",
       "group": "application",
-      "mime": "video/x-ms-wma",
+      "mime": "video/x-ms-asf",
       "isText": false,
       "extensions": [
         "asf"
@@ -391,11 +457,28 @@
       "status": "text"
     },
     {
+      "label": "au",
+      "group": "audio",
+      "mime": "audio/basic",
+      "isText": false,
+      "extensions": [
+        "au"
+      ],
+      "kaitaiSpecs": [
+        "au"
+      ],
+      "generatedHere": true,
+      "selfLevel": "",
+      "status": "spec-generated"
+    },
+    {
       "label": "autohotkey",
       "group": "code",
       "mime": "text/plain",
       "isText": true,
-      "extensions": [],
+      "extensions": [
+        "ahk"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -431,7 +514,7 @@
     },
     {
       "label": "avif",
-      "group": "video",
+      "group": "image",
       "mime": "image/avif",
       "isText": false,
       "extensions": [
@@ -445,7 +528,7 @@
     },
     {
       "label": "avro",
-      "group": "unknown",
+      "group": "application",
       "mime": "application/x-avro-binary",
       "isText": false,
       "extensions": [
@@ -476,6 +559,19 @@
       "isText": false,
       "extensions": [
         "ax"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "bam",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "bam"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -522,6 +618,32 @@
       "status": "gap"
     },
     {
+      "label": "beam",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "beam"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "berkeleydb",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "db"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "bib",
       "group": "text",
       "mime": "text/x-bibtex",
@@ -533,6 +655,19 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "blend",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "blend"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "bmp",
@@ -564,16 +699,17 @@
     },
     {
       "label": "bpl",
-      "group": "unknown",
+      "group": "code",
       "mime": "",
-      "isText": false,
+      "isText": true,
       "extensions": [
-        "bpl"
+        "bpl",
+        "bcpl"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
     },
     {
       "label": "brainfuck",
@@ -593,7 +729,7 @@
       "label": "brf",
       "group": "text",
       "mime": "text/plain",
-      "isText": false,
+      "isText": true,
       "extensions": [
         "brf",
         "bfm"
@@ -601,7 +737,22 @@
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
+    },
+    {
+      "label": "bson",
+      "group": "application",
+      "mime": "application/bson",
+      "isText": false,
+      "extensions": [
+        "bson"
+      ],
+      "kaitaiSpecs": [
+        "bson"
+      ],
+      "generatedHere": true,
+      "selfLevel": "",
+      "status": "spec-generated"
     },
     {
       "label": "bzip",
@@ -669,6 +820,33 @@
       "status": "gap"
     },
     {
+      "label": "caffe",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "caffemodel",
+        "prototxt"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "castledb",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "cdb"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
       "label": "cat",
       "group": "application",
       "mime": "application/octet-stream",
@@ -682,11 +860,39 @@
       "status": "gap"
     },
     {
-      "label": "cdf",
-      "group": "archive",
+      "label": "catboost",
+      "group": "application",
       "mime": "",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "cbm"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "cbor",
+      "group": "application",
+      "mime": "application/cbor",
+      "isText": false,
+      "extensions": [
+        "cbor"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "cdf",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "cdf"
+      ],
       "kaitaiSpecs": [
         "microsoft_cfb"
       ],
@@ -701,6 +907,19 @@
       "isText": false,
       "extensions": [
         "chm"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "cinema4d",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "c4d"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -782,11 +1001,50 @@
       "status": "text"
     },
     {
+      "label": "collada",
+      "group": "image",
+      "mime": "model/vnd.collada+xml",
+      "isText": true,
+      "extensions": [
+        "dae"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
       "label": "com",
       "group": "executable",
       "mime": "application/x-dosexec",
       "isText": false,
       "extensions": [],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "coreml",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "mlmodel"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "couchdb",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "couch"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -826,8 +1084,21 @@
       "status": "text"
     },
     {
+      "label": "cram",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "cram"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "crt",
-      "group": "text",
+      "group": "application",
       "mime": "application/x-x509-ca-cert",
       "isText": false,
       "extensions": [
@@ -920,6 +1191,19 @@
       "status": "gap"
     },
     {
+      "label": "cubin",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "cubin"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "dart",
       "group": "code",
       "mime": "text/plain",
@@ -933,6 +1217,32 @@
       "status": "text"
     },
     {
+      "label": "db2",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "db2"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "dbase",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "dbf"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "deb",
       "group": "archive",
       "mime": "application/vnd.debian.binary-package",
@@ -944,6 +1254,24 @@
       "generatedHere": false,
       "selfLevel": "container",
       "status": "self-container"
+    },
+    {
+      "label": "degas",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "pi1",
+        "pi2",
+        "pi3",
+        "pc1",
+        "pc2",
+        "pc3"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "dex",
@@ -965,7 +1293,10 @@
       "group": "executable",
       "mime": "application/x-android-dey",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "dey",
+        "odex"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -1015,12 +1346,14 @@
       "label": "django",
       "group": "code",
       "mime": "text/x-django",
-      "isText": false,
-      "extensions": [],
+      "isText": true,
+      "extensions": [
+        "djhtml"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
     },
     {
       "label": "dll",
@@ -1051,19 +1384,6 @@
       "status": "text"
     },
     {
-      "label": "dmigd",
-      "group": "text",
-      "mime": "text/plain",
-      "isText": true,
-      "extensions": [
-        "dm"
-      ],
-      "kaitaiSpecs": [],
-      "generatedHere": false,
-      "selfLevel": "",
-      "status": "text"
-    },
-    {
       "label": "dmg",
       "group": "archive",
       "mime": "application/x-apple-diskimage",
@@ -1075,6 +1395,19 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "gap"
+    },
+    {
+      "label": "dmigd",
+      "group": "text",
+      "mime": "text/plain",
+      "isText": true,
+      "extensions": [
+        "dm"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
     },
     {
       "label": "dmscript",
@@ -1133,7 +1466,7 @@
     },
     {
       "label": "dosmbr",
-      "group": "unknown",
+      "group": "executable",
       "mime": "application/octet-stream",
       "isText": false,
       "extensions": [],
@@ -1159,7 +1492,7 @@
     },
     {
       "label": "dsstore",
-      "group": "unknown",
+      "group": "application",
       "mime": "application/octet-stream",
       "isText": false,
       "extensions": [],
@@ -1169,6 +1502,19 @@
       "generatedHere": true,
       "selfLevel": "",
       "status": "spec-generated"
+    },
+    {
+      "label": "duckdb",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "duckdb"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "dwg",
@@ -1213,7 +1559,7 @@
     },
     {
       "label": "ebml",
-      "group": "unknown",
+      "group": "application",
       "mime": "application/octet-stream",
       "isText": false,
       "extensions": [],
@@ -1243,6 +1589,7 @@
       "mime": "text/plain",
       "isText": true,
       "extensions": [
+        "ex",
         "exs"
       ],
       "kaitaiSpecs": [],
@@ -1252,8 +1599,8 @@
     },
     {
       "label": "emf",
-      "group": "application",
-      "mime": "application/octet-stream",
+      "group": "image",
+      "mime": "image/emf",
       "isText": false,
       "extensions": [
         "emf"
@@ -1316,6 +1663,19 @@
       "status": "text"
     },
     {
+      "label": "erdas",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "img"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "erlang",
       "group": "code",
       "mime": "text/x-erlang",
@@ -1331,7 +1691,7 @@
     },
     {
       "label": "ese",
-      "group": "unknown",
+      "group": "application",
       "mime": "application/x-ms-ese",
       "isText": false,
       "extensions": [
@@ -1369,6 +1729,90 @@
       "status": "gap"
     },
     {
+      "label": "fasta",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "fa",
+        "fasta"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "fastq",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "fastq",
+        "fq"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "fbx",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "fbx"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "filemaker",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "fmp12",
+        "fp7"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "firebird",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "fdb",
+        "gdb"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "fits",
+      "group": "application",
+      "mime": "application/fits",
+      "isText": false,
+      "extensions": [
+        "fit",
+        "fits",
+        "fts"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "flac",
       "group": "audio",
       "mime": "audio/flac",
@@ -1380,6 +1824,19 @@
       "generatedHere": false,
       "selfLevel": "fields",
       "status": "self-fields"
+    },
+    {
+      "label": "flatgeobuf",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "fgb"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "flutter",
@@ -1407,7 +1864,7 @@
     },
     {
       "label": "fortran",
-      "group": "document",
+      "group": "code",
       "mime": "text/x-fortran",
       "isText": true,
       "extensions": [
@@ -1457,6 +1914,58 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "geojson",
+      "group": "application",
+      "mime": "application/geo+json",
+      "isText": true,
+      "extensions": [
+        "geojson"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "geopackage",
+      "group": "application",
+      "mime": "application/geopackage+sqlite3",
+      "isText": false,
+      "extensions": [
+        "gpkg"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "ggml",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "ggml"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "gguf",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "gguf"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "gif",
@@ -1509,6 +2018,33 @@
       "status": "text"
     },
     {
+      "label": "gltf",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "glb",
+        "gltf"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "gml",
+      "group": "application",
+      "mime": "application/gml+xml",
+      "isText": true,
+      "extensions": [
+        "gml"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
       "label": "go",
       "group": "code",
       "mime": "text/x-golang",
@@ -1523,9 +2059,9 @@
     },
     {
       "label": "gpx",
-      "group": "unknown",
-      "mime": "",
-      "isText": false,
+      "group": "application",
+      "mime": "application/gpx+xml",
+      "isText": true,
       "extensions": [
         "gpx"
       ],
@@ -1546,6 +2082,22 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "grib",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "grb",
+        "grb2",
+        "grib",
+        "grib2"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "groovy",
@@ -1592,8 +2144,22 @@
       "status": "text"
     },
     {
+      "label": "h2",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "h2.db",
+        "mv.db"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "h5",
-      "group": "archive",
+      "group": "application",
       "mime": "application/x-hdf5",
       "isText": false,
       "extensions": [
@@ -1647,6 +2213,20 @@
       "status": "text"
     },
     {
+      "label": "hdf4",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "h4",
+        "hdf"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "heif",
       "group": "image",
       "mime": "image/heic",
@@ -1664,7 +2244,7 @@
     },
     {
       "label": "hfs",
-      "group": "unknown",
+      "group": "archive",
       "mime": "application/x-hfs",
       "isText": false,
       "extensions": [
@@ -1705,17 +2285,31 @@
       "status": "text"
     },
     {
+      "label": "hsql",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "data",
+        "script"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "hta",
       "group": "code",
       "mime": "application/hta",
-      "isText": false,
+      "isText": true,
       "extensions": [
         "hta"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
     },
     {
       "label": "htaccess",
@@ -1746,10 +2340,12 @@
     },
     {
       "label": "hve",
-      "group": "unknown",
+      "group": "application",
       "mime": "",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "hve"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -1770,7 +2366,7 @@
     },
     {
       "label": "icc",
-      "group": "unknown",
+      "group": "application",
       "mime": "application/vnd.iccprofile",
       "isText": false,
       "extensions": [
@@ -1823,6 +2419,20 @@
       "status": "text"
     },
     {
+      "label": "iges",
+      "group": "image",
+      "mime": "model/iges",
+      "isText": true,
+      "extensions": [
+        "iges",
+        "igs"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
       "label": "ignorefile",
       "group": "code",
       "mime": "text/plain",
@@ -1834,8 +2444,23 @@
       "status": "text"
     },
     {
+      "label": "ilbm",
+      "group": "image",
+      "mime": "image/x-ilbm",
+      "isText": false,
+      "extensions": [
+        "iff",
+        "ilbm",
+        "lbm"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "img",
-      "group": "unknown",
+      "group": "archive",
       "mime": "",
       "isText": false,
       "extensions": [
@@ -1860,6 +2485,20 @@
       "status": "text"
     },
     {
+      "label": "intelhex",
+      "group": "executable",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "hex",
+        "ihex"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
       "label": "internetshortcut",
       "group": "application",
       "mime": "application/x-mswinurl",
@@ -1874,10 +2513,12 @@
     },
     {
       "label": "iosapp",
-      "group": "unknown",
+      "group": "executable",
       "mime": "",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "ipa"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -2012,6 +2653,19 @@
       "status": "text"
     },
     {
+      "label": "joblib",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "joblib"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "jp2",
       "group": "image",
       "mime": "image/jpeg2000",
@@ -2120,6 +2774,45 @@
       "status": "gap"
     },
     {
+      "label": "keras",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "keras"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "kml",
+      "group": "application",
+      "mime": "application/vnd.google-earth.kml+xml",
+      "isText": true,
+      "extensions": [
+        "kml"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "kmz",
+      "group": "application",
+      "mime": "application/vnd.google-earth.kmz",
+      "isText": false,
+      "extensions": [
+        "kmz"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "ko",
       "group": "executable",
       "mime": "application/x-executable-elf",
@@ -2133,6 +2826,19 @@
       "generatedHere": true,
       "selfLevel": "",
       "status": "spec-generated"
+    },
+    {
+      "label": "koala",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "koa"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "kotlin",
@@ -2160,6 +2866,19 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "las",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "las"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "latex",
@@ -2200,6 +2919,20 @@
       "status": "gap"
     },
     {
+      "label": "leveldb",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "ldb",
+        "log"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "lha",
       "group": "archive",
       "mime": "application/x-lha",
@@ -2227,6 +2960,33 @@
       "status": "text"
     },
     {
+      "label": "lightgbm",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "txt"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "lightwave",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "lwo",
+        "lws"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "lisp",
       "group": "code",
       "mime": "text/x-lisp",
@@ -2249,6 +3009,45 @@
       "isText": false,
       "extensions": [
         "litcoffee"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "llvm_bitcode",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "bc"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "llvm_ir",
+      "group": "code",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "ll"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "lmdb",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "mdb"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -2285,7 +3084,7 @@
     },
     {
       "label": "lrz",
-      "group": "unknown",
+      "group": "archive",
       "mime": "application/x-lrzip",
       "isText": false,
       "extensions": [
@@ -2308,6 +3107,19 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "luabytecode",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "luac"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "lz",
@@ -2337,10 +3149,12 @@
     },
     {
       "label": "lzx",
-      "group": "unknown",
+      "group": "archive",
       "mime": "",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "lzx"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -2388,7 +3202,7 @@
     },
     {
       "label": "maff",
-      "group": "unknown",
+      "group": "archive",
       "mime": "application/x-maff",
       "isText": false,
       "extensions": [
@@ -2411,6 +3225,22 @@
       "status": "text"
     },
     {
+      "label": "mapinfo",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "map",
+        "mid",
+        "mif",
+        "tab"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
       "label": "markdown",
       "group": "text",
       "mime": "text/markdown",
@@ -2425,6 +3255,19 @@
       "status": "text"
     },
     {
+      "label": "mat",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "mat"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "matlab",
       "group": "code",
       "mime": "text/x-matlab",
@@ -2437,6 +3280,46 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "max",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "max"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "maya",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "ma",
+        "mb"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "mbtiles",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "mbtiles"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "mht",
@@ -2467,6 +3350,20 @@
       "status": "spec-generated"
     },
     {
+      "label": "minidump",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "dmp",
+        "mdmp"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "mkv",
       "group": "video",
       "mime": "video/x-matroska",
@@ -2480,9 +3377,22 @@
       "status": "self-fields"
     },
     {
-      "label": "mp2",
-      "group": "unknown",
+      "label": "mongodb_bson",
+      "group": "application",
       "mime": "",
+      "isText": false,
+      "extensions": [
+        "bson"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "mp2",
+      "group": "audio",
+      "mime": "audio/mpeg",
       "isText": false,
       "extensions": [
         "mp2"
@@ -2550,6 +3460,22 @@
       "status": "gap"
     },
     {
+      "label": "msgpack",
+      "group": "application",
+      "mime": "application/vnd.msgpack",
+      "isText": false,
+      "extensions": [
+        "mpk",
+        "msgpack"
+      ],
+      "kaitaiSpecs": [
+        "msgpack"
+      ],
+      "generatedHere": true,
+      "selfLevel": "",
+      "status": "spec-generated"
+    },
+    {
       "label": "msi",
       "group": "archive",
       "mime": "application/x-msi",
@@ -2580,8 +3506,24 @@
       "status": "spec-generated"
     },
     {
+      "label": "mssql",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "bak",
+        "ldf",
+        "mdf",
+        "ndf"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "mst",
-      "group": "unknown",
+      "group": "archive",
       "mime": "",
       "isText": false,
       "extensions": [
@@ -2591,6 +3533,19 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "gap"
+    },
+    {
+      "label": "mtl",
+      "group": "image",
+      "mime": "model/mtl",
+      "isText": true,
+      "extensions": [
+        "mtl"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
     },
     {
       "label": "mui",
@@ -2632,6 +3587,74 @@
       "status": "gap"
     },
     {
+      "label": "mxnet",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "params"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "mysql_storage",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "ibd",
+        "myd",
+        "myi"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "ncnn",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "param"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "netcdf",
+      "group": "application",
+      "mime": "application/x-netcdf",
+      "isText": false,
+      "extensions": [
+        "cdf",
+        "nc"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "nifti",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "nii"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "nim",
       "group": "unknown",
       "mime": "",
@@ -2644,7 +3667,7 @@
     },
     {
       "label": "npy",
-      "group": "archive",
+      "group": "application",
       "mime": "application/octet-stream",
       "isText": false,
       "extensions": [
@@ -2671,6 +3694,20 @@
       "status": "spec-generated"
     },
     {
+      "label": "nrrd",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "nhdr",
+        "nrrd"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "null",
       "group": "unknown",
       "mime": "",
@@ -2685,7 +3722,7 @@
     },
     {
       "label": "nupkg",
-      "group": "unknown",
+      "group": "archive",
       "mime": "application/octet-stream",
       "isText": false,
       "extensions": [
@@ -2697,6 +3734,19 @@
       "generatedHere": true,
       "selfLevel": "",
       "status": "spec-generated"
+    },
+    {
+      "label": "obj",
+      "group": "image",
+      "mime": "model/obj",
+      "isText": true,
+      "extensions": [
+        "obj"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
     },
     {
       "label": "object",
@@ -2730,7 +3780,7 @@
     {
       "label": "ocaml",
       "group": "code",
-      "mime": "text-ocaml",
+      "mime": "text/ocaml",
       "isText": true,
       "extensions": [
         "ml",
@@ -2759,7 +3809,7 @@
     {
       "label": "odex",
       "group": "executable",
-      "mime": "application/x-executable-elf",
+      "mime": "application/x-android-dey",
       "isText": false,
       "extensions": [
         "odex"
@@ -2858,6 +3908,19 @@
       "status": "spec-generated"
     },
     {
+      "label": "omf",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "obj"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "one",
       "group": "document",
       "mime": "application/msonenote",
@@ -2872,7 +3935,7 @@
     },
     {
       "label": "onnx",
-      "group": "archive",
+      "group": "application",
       "mime": "application/octet-stream",
       "isText": false,
       "extensions": [
@@ -2897,6 +3960,73 @@
       "status": "spec-generated"
     },
     {
+      "label": "openscad",
+      "group": "code",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "scad"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "openvino_ir",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "xml"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "oracle_db",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "dbf",
+        "dmp"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "orc",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "orc"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "osm",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "osm",
+        "pbf"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "otf",
       "group": "font",
       "mime": "font/otf",
@@ -2914,7 +4044,26 @@
       "group": "application",
       "mime": "application/vnd.ms-outlook",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "msg",
+        "pst",
+        "ost"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "paddle",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "pdiparams",
+        "pdmodel",
+        "pdparams"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -2922,10 +4071,25 @@
     },
     {
       "label": "palmos",
-      "group": "unknown",
+      "group": "executable",
       "mime": "",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "prc"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "paradox",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "db"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -2933,7 +4097,7 @@
     },
     {
       "label": "parquet",
-      "group": "unknown",
+      "group": "application",
       "mime": "application/vnd.apache.parquet",
       "isText": false,
       "extensions": [
@@ -2961,10 +4125,15 @@
     },
     {
       "label": "pbm",
-      "group": "unknown",
-      "mime": "",
+      "group": "image",
+      "mime": "image/x-portable-anymap",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "pbm",
+        "pgm",
+        "ppm",
+        "pnm"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "fields",
@@ -2976,8 +4145,7 @@
       "mime": "application/vnd.tcpdump.pcap",
       "isText": false,
       "extensions": [
-        "pcap",
-        "pcapng"
+        "pcap"
       ],
       "kaitaiSpecs": [
         "pcap"
@@ -2985,6 +4153,32 @@
       "generatedHere": true,
       "selfLevel": "",
       "status": "spec-generated"
+    },
+    {
+      "label": "pcapng",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "pcapng"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "pcd",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "pcd"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "pdb",
@@ -3034,9 +4228,7 @@
       "mime": "application/x-pem-file",
       "isText": true,
       "extensions": [
-        "pem",
-        "pub",
-        "gpg"
+        "pem"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -3058,7 +4250,7 @@
     },
     {
       "label": "pgp",
-      "group": "unknown",
+      "group": "application",
       "mime": "application/pgp-keys",
       "isText": false,
       "extensions": [
@@ -3102,6 +4294,32 @@
       "status": "spec-generated"
     },
     {
+      "label": "ply",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "ply"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "pmtiles",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "pmtiles"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "png",
       "group": "image",
       "mime": "image/png",
@@ -3128,6 +4346,20 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "postgres_dump",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "backup",
+        "dump"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "postscript",
@@ -3186,7 +4418,7 @@
     },
     {
       "label": "printfox",
-      "group": "unknown",
+      "group": "image",
       "mime": "",
       "isText": false,
       "extensions": [],
@@ -3213,7 +4445,7 @@
     {
       "label": "proteindb",
       "group": "application",
-      "mime": "application/octet-stream",
+      "mime": "",
       "isText": true,
       "extensions": [
         "pdb"
@@ -3238,7 +4470,7 @@
     },
     {
       "label": "protobuf",
-      "group": "unknown",
+      "group": "application",
       "mime": "application/protobuf",
       "isText": false,
       "extensions": [
@@ -3266,22 +4498,21 @@
       "status": "self-fields"
     },
     {
-      "label": "pytorch",
-      "group": "application",
-      "mime": "application/octet-stream",
-      "isText": false,
+      "label": "ptx",
+      "group": "code",
+      "mime": "",
+      "isText": true,
       "extensions": [
-        "pt",
-        "pth"
+        "ptx"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
     },
     {
       "label": "pub",
-      "group": "unknown",
+      "group": "document",
       "mime": "application/x-mspublisher",
       "isText": false,
       "extensions": [
@@ -3324,11 +4555,52 @@
     },
     {
       "label": "pythonpar",
-      "group": "unknown",
+      "group": "executable",
       "mime": "",
       "isText": false,
       "extensions": [
-        "par"
+        "par",
+        "pyz"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "pytorch",
+      "group": "application",
+      "mime": "application/octet-stream",
+      "isText": false,
+      "extensions": [
+        "pt",
+        "pth"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "pytorch_export",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "pt2"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "qgis",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "qgz"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -3425,6 +4697,21 @@
       "status": "spec-generated"
     },
     {
+      "label": "rdata",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "rda",
+        "rdata",
+        "rds"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "rdf",
       "group": "text",
       "mime": "application/rdf+xml",
@@ -3439,10 +4726,64 @@
     },
     {
       "label": "rdp",
-      "group": "unknown",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "rdp"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "realm",
+      "group": "application",
       "mime": "",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "realm"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "redis_aof",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "aof"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "redis_rdb",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "rdb"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "rhinoceros",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "3dm"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -3483,6 +4824,19 @@
       "isText": false,
       "extensions": [
         "rll"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "rocksdb",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "sst"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -3558,11 +4912,38 @@
     },
     {
       "label": "rzip",
-      "group": "unknown",
-      "mime": "",
+      "group": "archive",
+      "mime": "application/x-rzip",
       "isText": false,
       "extensions": [
         "rz"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "safetensors",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "safetensors"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "sas",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "sas7bdat",
+        "xpt"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -3586,7 +4967,7 @@
       "label": "scheme",
       "group": "code",
       "mime": "text/x-scheme",
-      "isText": false,
+      "isText": true,
       "extensions": [
         "scm",
         "ss"
@@ -3594,7 +4975,7 @@
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
     },
     {
       "label": "scr",
@@ -3613,14 +4994,16 @@
     },
     {
       "label": "scriptwsf",
-      "group": "unknown",
-      "mime": "",
-      "isText": false,
-      "extensions": [],
+      "group": "code",
+      "mime": "text/xml",
+      "isText": true,
+      "extensions": [
+        "wsf"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
     },
     {
       "label": "scss",
@@ -3634,6 +5017,20 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "segy",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "segy",
+        "sgy"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "sevenzip",
@@ -3663,11 +5060,27 @@
     },
     {
       "label": "sh3d",
-      "group": "unknown",
+      "group": "image",
       "mime": "",
       "isText": false,
       "extensions": [
         "sh3d"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "shapefile",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "dbf",
+        "prj",
+        "shp",
+        "shx"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -3686,6 +5099,32 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "sketchup",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "skp"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "skops",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "skops"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "smali",
@@ -3742,6 +5181,34 @@
       "status": "text"
     },
     {
+      "label": "spirv",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "spv"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "spss",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "por",
+        "sav",
+        "zsav"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "sql",
       "group": "code",
       "mime": "application/x-sql",
@@ -3757,7 +5224,7 @@
     {
       "label": "sqlite",
       "group": "application",
-      "mime": "",
+      "mime": "application/vnd.sqlite3",
       "isText": false,
       "extensions": [
         "sqlite",
@@ -3775,11 +5242,28 @@
       "group": "archive",
       "mime": "application/octet-stream",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "sqfs",
+        "squashfs"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
       "status": "gap"
+    },
+    {
+      "label": "srecord",
+      "group": "executable",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "s19",
+        "srec"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
     },
     {
       "label": "srt",
@@ -3788,6 +5272,33 @@
       "isText": true,
       "extensions": [
         "srt"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "stata",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "dta"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "step",
+      "group": "image",
+      "mime": "model/step",
+      "isText": true,
+      "extensions": [
+        "step",
+        "stp"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -3835,14 +5346,16 @@
     },
     {
       "label": "svd",
-      "group": "unknown",
-      "mime": "",
-      "isText": false,
-      "extensions": [],
+      "group": "code",
+      "mime": "application/xml",
+      "isText": true,
+      "extensions": [
+        "svd"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
     },
     {
       "label": "svg",
@@ -3949,6 +5462,61 @@
       "status": "text"
     },
     {
+      "label": "tensorflow_checkpoint",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "ckpt",
+        "index"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "tensorflowjs",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "json"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
+      "label": "tensorrt",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "engine",
+        "plan"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "terraform",
+      "group": "code",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "tf",
+        "tfvars"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
+    },
+    {
       "label": "textproto",
       "group": "code",
       "mime": "text/plain",
@@ -3962,6 +5530,33 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "tflite",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "tflite"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "tfrecord",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "tfrecord",
+        "tfrecords"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "tga",
@@ -4005,7 +5600,7 @@
     },
     {
       "label": "tmdx",
-      "group": "unknown",
+      "group": "document",
       "mime": "",
       "isText": false,
       "extensions": [
@@ -4029,6 +5624,19 @@
       "generatedHere": false,
       "selfLevel": "",
       "status": "text"
+    },
+    {
+      "label": "torchscript",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "pt"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "torrent",
@@ -4057,7 +5665,7 @@
     {
       "label": "tsv",
       "group": "code",
-      "mime": "text/tsv",
+      "mime": "text/tab-separated-values",
       "isText": true,
       "extensions": [
         "tsv"
@@ -4178,10 +5786,40 @@
     },
     {
       "label": "udf",
-      "group": "unknown",
+      "group": "archive",
       "mime": "application/x-udf-image",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "udf",
+        "iso"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "uefi_fv",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "fd",
+        "fv"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "uf2",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "uf2"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -4200,7 +5838,7 @@
     },
     {
       "label": "unixcompress",
-      "group": "unknown",
+      "group": "archive",
       "mime": "application/x-compress",
       "isText": false,
       "extensions": [
@@ -4217,6 +5855,33 @@
       "mime": "application/octet-stream",
       "isText": false,
       "extensions": [],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "unsupported",
+      "group": "inode",
+      "mime": "inode/x-unsupported",
+      "isText": false,
+      "extensions": [],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "usd",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "usd",
+        "usda",
+        "usdc",
+        "usdz"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -4243,7 +5908,8 @@
       "mime": "",
       "isText": false,
       "extensions": [
-        "vbe"
+        "vbe",
+        "jse"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -4252,11 +5918,12 @@
     },
     {
       "label": "vcard",
-      "group": "unknown",
+      "group": "application",
       "mime": "text/vcard",
-      "isText": false,
+      "isText": true,
       "extensions": [
-        "vcard"
+        "vcard",
+        "vcf"
       ],
       "kaitaiSpecs": [],
       "generatedHere": false,
@@ -4264,15 +5931,30 @@
       "status": "self-fields"
     },
     {
-      "label": "vcs",
-      "group": "unknown",
+      "label": "vcf_genomics",
+      "group": "application",
       "mime": "",
-      "isText": false,
-      "extensions": [],
+      "isText": true,
+      "extensions": [
+        "vcf"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
-      "status": "gap"
+      "status": "text"
+    },
+    {
+      "label": "vcs",
+      "group": "application",
+      "mime": "text/x-vcalendar",
+      "isText": true,
+      "extensions": [
+        "vcs"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
     },
     {
       "label": "vcxproj",
@@ -4305,10 +5987,12 @@
     },
     {
       "label": "vhd",
-      "group": "unknown",
+      "group": "archive",
       "mime": "application/x-vhd",
       "isText": false,
-      "extensions": [],
+      "extensions": [
+        "vhd"
+      ],
       "kaitaiSpecs": [],
       "generatedHere": false,
       "selfLevel": "",
@@ -4328,6 +6012,19 @@
       "status": "text"
     },
     {
+      "label": "vib",
+      "group": "archive",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "vib"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "visio",
       "group": "document",
       "mime": "application/vnd.ms-visio.drawing.main+xml",
@@ -4344,6 +6041,21 @@
       "generatedHere": true,
       "selfLevel": "",
       "status": "spec-generated"
+    },
+    {
+      "label": "vtk",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "vtk",
+        "vtp",
+        "vtu"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
     },
     {
       "label": "vtt",
@@ -4454,7 +6166,7 @@
     },
     {
       "label": "wim",
-      "group": "unknown",
+      "group": "archive",
       "mime": "application/x-ms-wim",
       "isText": false,
       "extensions": [
@@ -4481,6 +6193,32 @@
       "generatedHere": true,
       "selfLevel": "",
       "status": "spec-generated"
+    },
+    {
+      "label": "wiredtiger",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "wt"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "wkt",
+      "group": "application",
+      "mime": "",
+      "isText": true,
+      "extensions": [
+        "wkt"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "text"
     },
     {
       "label": "wma",
@@ -4579,6 +6317,33 @@
       "status": "gap"
     },
     {
+      "label": "xcoff",
+      "group": "executable",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "o"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
+      "label": "xgboost",
+      "group": "application",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "json",
+        "ubj"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "xls",
       "group": "document",
       "mime": "application/vnd.ms-excel",
@@ -4596,7 +6361,7 @@
     {
       "label": "xlsb",
       "group": "document",
-      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mime": "application/vnd.ms-excel.sheet.binary.macroEnabled.12",
       "isText": false,
       "extensions": [
         "xlsb"
@@ -4652,9 +6417,9 @@
     },
     {
       "label": "xsd",
-      "group": "unknown",
-      "mime": "",
-      "isText": false,
+      "group": "code",
+      "mime": "application/xml",
+      "isText": true,
       "extensions": [
         "xsd"
       ],
@@ -4705,6 +6470,20 @@
       "status": "text"
     },
     {
+      "label": "zbrush",
+      "group": "image",
+      "mime": "",
+      "isText": false,
+      "extensions": [
+        "zpr",
+        "ztl"
+      ],
+      "kaitaiSpecs": [],
+      "generatedHere": false,
+      "selfLevel": "",
+      "status": "gap"
+    },
+    {
       "label": "zig",
       "group": "code",
       "mime": "text/zig",
@@ -4734,7 +6513,7 @@
     },
     {
       "label": "zlibstream",
-      "group": "application",
+      "group": "archive",
       "mime": "application/zlib",
       "isText": false,
       "extensions": [],
